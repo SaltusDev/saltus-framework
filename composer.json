@@ -56,7 +56,8 @@
 	},
 	"scripts": {
 		"phpstan": "./vendor/bin/phpstan analyse --memory-limit=2G",
-		"phpcs": "./vendor/bin/phpcs --standard=phpcs.xml"
+		"phpcs": "./vendor/bin/phpcs --standard=phpcs.xml",
+		"test": "./vendor/bin/phpunit -c phpunit.xml.dist"
 	},
 	"minimum-stability": "dev",
 	"prefer-stable": true,
