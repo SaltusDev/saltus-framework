@@ -7,7 +7,7 @@ Visit saltus.dev for more information.
 
 ## Version
 
-### Current version [1.3.5] - 2026-06-20
+### Current version [1.3.6] - 2026-11-28
 
 See [change log file](CHANGELOG.md) for full details.
 

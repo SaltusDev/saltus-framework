@@ -2,6 +2,10 @@
 
 
 ## [Unreleased]
+
+## [1.3.6] - 2026-11-28
+	- Fix: `SaltusQuickEdit` declared a namespace outside the package PSR-4 root, so any model with `quick_edit` enabled died with "Class not found" on activation. Present since 1.3.4; 1.1.3 was unaffected.
+	- Test: Add a PHPUnit suite covering QuickEdit class resolution, the `Processable` contract and field normalisation, and run it in CI. 1.3.4 and 1.3.5 shipped with no tests at all, which is why the above reached a tag.
 	- Fix: Bring the source tree back to a clean PHPStan level 7 run.
 	- Improvement: Tighten service, model, asset, admin column, admin filter, and meta feature typing.
 	- Docs: Document local static-analysis and coding-standard checks.
